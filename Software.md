@@ -23,9 +23,7 @@ Tabla 1: Puertos de entrada y variables correspondientes en código.
 * **Enviar:** En este estado se inserta la data de los canales analógicos y digitales dentro del protocolo de comunicación y la nueva trama se envía mediante comunicación serial al ordenador para su posterior uso.
 
 ### Implementación en C:
-
-`
-for(;;){
+` for(;;){
 	  switch(estado){
 	  
 	  case ESPERAR:
@@ -71,4 +69,4 @@ for(;;){
 	  default:
 		  break;
 	  }
-  }`
+  } `
