@@ -78,6 +78,7 @@ Para desarrollar el proyecto utilizamos un procesador HCS08DemoQE para realizar 
 </p>
 figura 9: Microprocesadores DemoQE y Arduino one
 
+
 | Puerto de entrada del DemoQe | Componente del DemoQE asociado | Variable asociada en el código |    Sensor   |
 |:----------------------------:|:------------------------------:|:------------------------------:|:-----------:|
 |             PTA0             |           Canal 0 ADC          |              iADC1             |    Sharp    |
