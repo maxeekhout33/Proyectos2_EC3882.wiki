@@ -1,7 +1,7 @@
-**Implementación y Diseño**
+[**Inicio**](https://github.com/maxeekhout33/Proyectos2_EC3882/wiki/Inicio)
 
-**Hardware**
+[**Diseño e Implementación**](https://github.com/maxeekhout33/Proyectos2_EC3882/wiki/Dise%C3%B1o-e-Implementaci%C3%B3n)
 
-**Firmware**
+[**Hardware**](https://github.com/maxeekhout33/Proyectos2_EC3882/wiki/Hardware)
 
-**Software**
+[**Software**](https://github.com/maxeekhout33/Proyectos2_EC3882/wiki/Software)
