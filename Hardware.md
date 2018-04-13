@@ -43,6 +43,18 @@ figura 5: Circuito de alimentación
 
 ## Canal de adquisición:
 
-## DemoQE: 
+## Microprocesador: 
+Para desarrollar el proyecto utilizamos un procesador HCS08DemoQE para realizar el Firmwire y como auxiliar para la adquisición de datos del sensor MPU6050 utilizamos un Arduino One.
 
+<p align="center">
+<img width="386" height="141" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/micro.PNG">
+</p>
+figura 6: Microprocesadores DemoQE y Arduino one
+
+| Puerto de entrada del DemoQe | Componente del DemoQE asociado | Variable asociada en el código |    Sensor   |
+|:----------------------------:|:------------------------------:|:------------------------------:|:-----------:|
+|             PTA0             |           Canal 0 ADC          |              iADC1             |    Sharp    |
+|             PTA1             |           Canal 1 ADC          |              iADC2             |  Giroscopio |
+|             PTA6             |             Bit5:IO            |               D1               |    Knock    |
+|             PTA7             |             Bit4:I0            |               D2               | Efecto Hall |
 
