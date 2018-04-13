@@ -1,5 +1,5 @@
 ## Sensores:
-* Sensor de proximidad: Sharp GP2Y0A21
+* Sensor de proximidad _Sharp GP2Y0A21_ : Utilizado para determinar la flexión de la articulación del codo, explicado con mayor detalle en la parte de implementación y diseño
 
 <p align="center">
 <img width="465" height="158" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/sensor_sharp.PNG">
@@ -7,7 +7,7 @@
 figura 1: Sensor Sharp
 
 
-* Acelerómetro-giróscopo: Mpu6050
+* Acelerómetro-giróscopo Mpu6050: Utilizado para determinar la flexión de la articulación del hombro, explicado con mayor detalle en la parte de implementación y diseño
 
 <p align="center">
 <img width="470" height="160" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/sensor_giroscopo.PNG">
@@ -15,7 +15,7 @@ figura 1: Sensor Sharp
 figura 2: Acelerómetro con giróscopo
 
 
-* Sensor de efecto Hall: Hal501
+* Sensor de efecto Hall Hal501: Empleado para generar una señal de alarma que refleje el deseo de inhabilitar el movimiento de la extremidad superior controlada, explicado con mayor detalle en la parte de implementación y diseño.
 
 <p align="center">
 <img width="302" height="170" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/sensor_hall.PNG">
@@ -23,7 +23,7 @@ figura 2: Acelerómetro con giróscopo
 figura 3: Sensor de efecto Hall
 
 
-* Sensor knock: KY-031
+* Sensor knock KY-031: Empleado para generar un señal de alarma que refleje un golpe en la extremidad superior controlada, explicado con mayor detalle en la parte de implementación y diseño.
 
 <p align="center">
 <img width="386" height="125" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/sensor_knock.PNG">
@@ -41,6 +41,8 @@ La alimentación del montaje se realiza mediante un regulador portátil que conv
 </p>
 figura 5: Circuito de alimentación
 
-## Canal de adquisición
+## Canal de adquisición:
+
+
 
 
