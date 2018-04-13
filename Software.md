@@ -24,7 +24,8 @@ Tabla 1: Puertos de entrada y variables correspondientes en código.
 
 ### Implementación en C:
 
-`for(;;){
+`
+for(;;){
 	  switch(estado){
 	  
 	  case ESPERAR:
