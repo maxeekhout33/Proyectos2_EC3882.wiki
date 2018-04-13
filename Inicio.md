@@ -1,4 +1,4 @@
-# **Mimetizador de movimiento de extremidades superiores para asistencia a distancia**
+# **Sistema mimetizador de movimiento de extremidades superiores**
 
 ## Resumen
 La seguridad e integridad del humano siempre ha sido de las principales prioridades del progreso científico, este proyecto tiene como objetivo disminuir la exposición de los humanos a actividades riesgosas como desactivar bombas o manipular materiales químicos y/o radioactivos a través de la asistencia remota mediante un sistema de mimetización de movimiento de extremidades superiores reflejados en brazos robóticos. 
