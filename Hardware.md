@@ -50,14 +50,25 @@ Este canal de acondicionamiento se utilizó para la señal proveniente del senso
 <p align="center">
 <img width="386" height="141" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/adquisicion_canal_analogico.PNG">
 </p>
+figura 6: Canal de adquisición para sensores analógicos.
 
 Para la realización de este circuito se utilizó el integrado LM324 en configuración seguidor para aislar el sensor del DemoQE, este integrado presenta las siguientes características:
 
 <p align="center">
 <img width="792" height="185" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/adquisicion_canal_analogico_amplificador.PNG">
 </p>
+figura 7: Características integrado LM324.
 
 ### Circuito de acondicionamiento para sensores digitales:
+Para los sensores digitales no se utilizó ningún integrado, solo se hizo un divisor de voltaje con resistencias de 15k y 22k para reducir su voltaje de salida de 5V a alrededor de 3V, a demás se utilizó un zener de 3V como regulador para proteger la integridad del DemoQE garantizando un valor máximo de entrada de 3V.
+
+<p align="center">
+<img width="386" height="141" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/adquisicion_canal_digital.PNG">
+</p>
+figura 8: Canal de adquisición para sensores digitales.
+
+Cabe resaltar que aunque el giroscopio al tener una medida continua, se acondiciona con este canal, debido a que la salida del arduino está aislada, evitando la necesidad de conectarlo al canal de adquisición analógico.
+
 
 ## Microprocesador: 
 Para desarrollar el proyecto utilizamos un procesador HCS08DemoQE para realizar el Firmwire y como auxiliar para la adquisición de datos del sensor MPU6050 utilizamos un Arduino One.
@@ -65,7 +76,7 @@ Para desarrollar el proyecto utilizamos un procesador HCS08DemoQE para realizar 
 <p align="center">
 <img width="386" height="141" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/micro.PNG">
 </p>
-figura 6: Microprocesadores DemoQE y Arduino one
+figura 9: Microprocesadores DemoQE y Arduino one
 
 | Puerto de entrada del DemoQe | Componente del DemoQE asociado | Variable asociada en el código |    Sensor   |
 |:----------------------------:|:------------------------------:|:------------------------------:|:-----------:|
