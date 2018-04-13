@@ -315,3 +315,19 @@ display.fill(white)
         fpsClock.tick(30)`
 
 ## Códigos empleados:
+
+### DemoQE:
+[main.c](https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/main.c)
+[Events.c](https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/Events.c)
+[Events.h](https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/Events.h)
+
+### Arduino:
+[sketch_mar19a.ino](https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/sketch_mar19a.ino)
+
+### Python:
+[Arm3.py](https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/Arm3.py)
+[armpart.py](https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/armpart.py)
+[popupmsg.py](https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/popupmsg.py)
+[hand.png](https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/hand.png)
+[forearm.png](https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/forearm.png)
+[upperarm.png](https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/upperarm.png)
