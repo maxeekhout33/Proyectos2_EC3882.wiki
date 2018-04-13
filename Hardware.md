@@ -42,6 +42,22 @@ La alimentación del montaje se realiza mediante un regulador portátil que conv
 figura 5: Circuito de alimentación
 
 ## Canal de adquisición:
+Esta etapa se emplea como un acondicionamiento de los valores de salida de los sensores para la recepción y posterior procesamiento en el DemoQE sin comprometer su integridad, estos circuitos poseen las siguientes características:
+
+### Circuito de acondicionamiento para sensores analógicos:
+
+Este canal de acondicionamiento se utilizó para la señal proveniente del sensores infrarrojo Sharp, tomando en cuenta que el voltaje máximo a la salida de este era de alrededor de 3.1V se realizó un divisor de tensión con las resistencias de 15kΩ y 22kΩ, en donde el mayor voltaje obtenido disminuyó a 1.5V.
+<p align="center">
+<img width="386" height="141" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/adquisicion_canal_analogico.PNG">
+</p>
+
+Para la realización de este circuito se utilizó el integrado LM324 en configuración seguidor para aislar el sensor del DemoQE, este integrado presenta las siguientes características:
+
+<p align="center">
+<img width="420" height="141" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/adquisicion_canal_analogico_amplificador.PNG">
+</p>
+
+### Circuito de acondicionamiento para sensores digitales:
 
 ## Microprocesador: 
 Para desarrollar el proyecto utilizamos un procesador HCS08DemoQE para realizar el Firmwire y como auxiliar para la adquisición de datos del sensor MPU6050 utilizamos un Arduino One.
@@ -57,6 +73,5 @@ figura 6: Microprocesadores DemoQE y Arduino one
 |             PTA1             |           Canal 1 ADC          |              iADC2             |  Giroscopio |
 |             PTA6             |             Bit5:IO            |               D1               |    Knock    |
 |             PTA7             |             Bit4:I0            |               D2               | Efecto Hall |
-</p>
 </p>
 Tabla 1: Puertos utilizados del DemoQE para adquisición de datos
