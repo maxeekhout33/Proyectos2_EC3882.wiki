@@ -18,14 +18,14 @@ figura 2: Acelerómetro con giróscopo
 <p align="center">
 <img width="302" height="170" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/sensor_hall.PNG">
 </p>
-figura 1: Sensor de efecto Hall
+figura 3: Sensor de efecto Hall
 
 * Sensor knock: KY-031
 
 <p align="center">
 <img width="386" height="125" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/sensor_knock.PNG">
 </p>
-figura 1: Sensor knock
+figura 4: Sensor knock
 
 
 ## Alimentación:
@@ -36,4 +36,4 @@ La alimentación del montaje se realiza mediante un regulador portátil que conv
 <p align="center">
 <img width="594" height="208" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/regulador_3.PNG">
 </p>
-figura 4: Circuito de alimentación
+figura 5: Circuito de alimentación
