@@ -57,4 +57,4 @@ figura 6: Microprocesadores DemoQE y Arduino one
 |             PTA1             |           Canal 1 ADC          |              iADC2             |  Giroscopio |
 |             PTA6             |             Bit5:IO            |               D1               |    Knock    |
 |             PTA7             |             Bit4:I0            |               D2               | Efecto Hall |
-
+Tabla 1: Puertos utilizados del DemoQE para adquisición de datos
