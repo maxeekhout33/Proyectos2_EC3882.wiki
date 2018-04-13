@@ -5,3 +5,5 @@
 [**Hardware**](https://github.com/maxeekhout33/Proyectos2_EC3882/wiki/Hardware)
 
 [**Software**](https://github.com/maxeekhout33/Proyectos2_EC3882/wiki/Software)
+
+[**Resultados**](https://github.com/maxeekhout33/Proyectos2_EC3882/wiki/Resultados)
