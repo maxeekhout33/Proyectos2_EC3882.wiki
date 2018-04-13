@@ -15,7 +15,7 @@ Para esta versión trabajamos con las articulaciones codo y hombro.
 * **Detector de golpes en el dispositivo:** Se utilizó un sensor knock KY-031 para detectar movimientos bruscos en el brazo robótico controlado.
 
 <p align="center">
-<img width="629" height="182" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/knock.PNG">
+<img width="314" height="91" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/knock.PNG">
 </p>
 
 * **Inhabilitador de movimiento del brazo:** Para esta característica se empleó un sensor de Efecto Hall en la punta de un dedo y un imán en otro de manera de que cuando se acercasen estos indicara que se inhabilitara el movimiento de la extremidad manipulada.
