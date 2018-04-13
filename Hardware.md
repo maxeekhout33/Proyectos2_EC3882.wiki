@@ -54,7 +54,7 @@ Este canal de acondicionamiento se utilizó para la señal proveniente del senso
 Para la realización de este circuito se utilizó el integrado LM324 en configuración seguidor para aislar el sensor del DemoQE, este integrado presenta las siguientes características:
 
 <p align="center">
-<img width="420" height="141" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/adquisicion_canal_analogico_amplificador.PNG">
+<img width="792" height="185" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/adquisicion_canal_analogico_amplificador.PNG">
 </p>
 
 ### Circuito de acondicionamiento para sensores digitales:
