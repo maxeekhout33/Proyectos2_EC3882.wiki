@@ -160,7 +160,7 @@ El sensor Mpu6050 trabaja bajo el protocolo de comunicación I2C, para obtener s
 
 
 ## Comunicación DemoQE-Ordenador:
-Se efectuó mediante comunicación serial. Se estableció el siguiente protocolo de comunicación para las tramas enviadas mediante este método:
+Se efectuó mediante comunicación serial. Se estableció el siguiente protocolo de comunicación para las tramas enviadas a través de este método:
 
 <p align="center">
 <img width="605" height="65" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/protocolo%20de%20comunicacion.PNG">
