@@ -43,6 +43,6 @@ figura 5: Circuito de alimentación
 
 ## Canal de adquisición:
 
-
+## DemoQE: 
 
 
