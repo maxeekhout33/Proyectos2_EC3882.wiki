@@ -6,6 +6,7 @@
 </p>
 figura 1: Sensor Sharp
 
+
 * Acelerómetro-giróscopo: Mpu6050
 
 <p align="center">
@@ -13,12 +14,14 @@ figura 1: Sensor Sharp
 </p>
 figura 2: Acelerómetro con giróscopo
 
+
 * Sensor de efecto Hall: Hal501
 
 <p align="center">
 <img width="302" height="170" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/sensor_hall.PNG">
 </p>
 figura 3: Sensor de efecto Hall
+
 
 * Sensor knock: KY-031
 
@@ -37,3 +40,7 @@ La alimentación del montaje se realiza mediante un regulador portátil que conv
 <img width="594" height="208" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/regulador_3.PNG">
 </p>
 figura 5: Circuito de alimentación
+
+## Canal de adquisición
+
+
