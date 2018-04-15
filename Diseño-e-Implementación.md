@@ -10,6 +10,7 @@ Para esta versión trabajamos con las articulaciones codo y hombro.
 <img width="629" height="182" src="https://github.com/maxeekhout33/Proyectos2_EC3882/blob/master/Brazo.PNG">
 </p>
 Figura 1: Articulaciones
+
 ## Otras Características:
 
 * **Detector de golpes en el dispositivo:** Se utilizó un sensor knock KY-031 para detectar movimientos bruscos en el brazo robótico controlado.
